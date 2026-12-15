@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Midnight Run: Road Fighter 2",
+  "system": "Arcade",
+  "type": "recomp",
+  "original": {
+    "region": "Europe",
+    "revision": "EAA 1.11"
+  },
+  "targets": [
+    "Linux"
+  ],
+  "approach": "Native Linux x86-64 recompilation with SDL3; requires the player's own original arcade dump.",
+  "notes": "The README documents a 1920 × 1080 test on ROG Ally with Bazzite. 60 FPS is a presentation target, not a guarantee."
+}
