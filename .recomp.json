@@ -1,15 +1,25 @@
 {
   "$schema": "https://recomp.fyi/schema/v1.json",
   "game": "Midnight Run: Road Fighter 2",
+  "wikidata": "Q11692596",
   "system": "Arcade",
   "type": "recomp",
+  "project": "Midnight Run Native",
+  "status": "in-progress",
+  "targets": [
+    "Linux"
+  ],
   "original": {
     "region": "Europe",
     "revision": "EAA 1.11"
   },
-  "targets": [
-    "Linux"
+  "toolchain": "ZR107 PowerPC 403GA translator (cpu/lift.py)",
+  "approach": "Static recompilation of the PowerPC, 68000 and SHARC programs for Linux x86-64 with SDL3.",
+  "maintainers": [
+    {
+      "name": "Cyberbonzo",
+      "link": "https://github.com/Cyberbonzo"
+    }
   ],
-  "approach": "Native Linux x86-64 recompilation with SDL3; requires the player's own original arcade dump.",
-  "notes": "The README documents a 1920 × 1080 test on ROG Ally with Bazzite. 60 FPS is a presentation target, not a guarantee."
+  "notes": "Requires your own midnrun.zip. A race was tested at 1920 × 1080 on ROG Ally with Bazzite. The 60 FPS presentation target depends on the scene."
 }
